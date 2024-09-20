@@ -1,4 +1,5 @@
 ### Parsa Hejazi (40247098)
+UI and Frontend of the project.
 ### Amro Atique (40272828)
 ### Parsa Rashidi (40279021)
 ### Han Lee (40265531)
