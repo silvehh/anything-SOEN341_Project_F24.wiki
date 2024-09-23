@@ -1,5 +1,5 @@
 ### Parsa Hejazi (40247098)
-HTML, CSS & Styling, JavaScript, Server Side
+CSS & Styling, JavaScript, Server Side
 
 ### Amro Atique (40272828)
 JavaScript, Server Side
