@@ -8,7 +8,7 @@ JavaScript, Server Side
 HTML, CSS & Styling
 
 ### Han Lee (40265531)
-JavaScript
+JavaScript, Meeting Minute Writer
 
 ### Frankies Vat (40218933)
 HTML
